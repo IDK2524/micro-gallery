@@ -1,13 +1,41 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>微境 · 互动空间收藏馆</title>
-<link rel="stylesheet" href="style.css">
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>微境 · Micro Gallery</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="glass.css">
+</head>
+<body>
 <main>
-<header><strong><svg width="32" height="32" viewBox="0 0 32 32" stroke="#90dfdb" fill="none" stroke-width="1.7"><path d="M16 2 30 10 16 18 2 10Z M2 16 16 24 30 16M2 22 16 30 30 22"/></svg>微境</strong><label>画质 <select aria-label="画质"></select></label></header>
-<h1>选择一个空间</h1>
-<section>
-<a href="rain.html"><img src="rain.webp" alt=""><footer><div><small>Tsukineko Mart</small>雨夜便利店</div><b>↗</b></footer></a>
-<a href="pool.html"><img src="pool.webp" alt=""><footer><div><small>Backrooms · Level 37</small>泳池房</div><b>↗</b></footer></a>
-<a href="train.html"><img src="train.webp" alt=""><footer><div><small>Summer Sea Line</small>海上列车</div><b>↗</b></footer></a>
-<a href="airport.html" title="冷白灯下，夜航客机静候在雨中的 B04 机位。"><img src="airport.webp" alt=""><footer><div><small>Rainy Midnight Apron</small>午夜机场</div><b>↗</b></footer></a>
+<header><nav>
+<a href="#" class="logo"><svg viewBox="0 0 32 32"><path d="M16 2 30 10 16 18 2 10Z M2 16 16 24 30 16M2 22 16 30 30 22"/></svg>微境 <span>Micro Gallery</span></a>
+<div class="nav-tools glass"><a href="#collection">作品集</a><i></i>
+<label class="quality">画质<select aria-label="首页画质"></select></label></div>
+</nav></header>
+<section id="hero">
+<div id="posters"></div>
+<a id="feature"><div aria-live="polite"><small></small><h1></h1><b class="glass">进入空间 <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></b></div></a>
+<div class="steps"><output></output><div class="pager glass"><button aria-label="上一件" data-icon="left"></button><button aria-label="下一件" data-icon="right"></button></div></div>
 </section>
-<p>拖动旋转　 ·　 滚轮或双指缩放　 ·　 空格暂停</p>
-</main><script src="quality.js"></script></html>
+<article id="collection"><h2>作品集</h2><div id="grid"></div></article>
+</main>
+<div id="layers"></div>
+<div id="shade"></div>
+<div id="controls" hidden role="region" aria-label="场景控制">
+<div class="top">
+<button id="back" class="glass" data-icon="left">作品集</button>
+<div class="settings glass"><label class="quality">画质<select aria-label="场景画质"></select></label><i></i><button id="full" aria-label="全屏" data-icon="full"></button></div>
+</div>
+<div class="dock glass">
+<button id="pause" aria-label="暂停" data-icon="pause"></button>
+<button id="spin" aria-label="自动环绕" aria-pressed="false" data-icon="spin"></button>
+<i></i>
+<button id="minus" aria-label="缩小" data-icon="minus"></button>
+<button id="plus" aria-label="放大" data-icon="plus"></button>
+<i></i>
+<button id="reset" aria-label="恢复视角" data-icon="reset"></button>
+</div>
+</div>
+<div id="status" role="status" hidden></div>
+<script src="gallery.js"></script><script src="glass.js"></script>
+</body></html>
