@@ -26,5 +26,6 @@ nav>*{pointer-events:auto}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 section a:nth-child(3){background:#0d1b2b}
 section a:nth-child(3) small{color:#8ed6ff}
-@media(min-width:920px){section{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.8vw,28px)}footer{font-size:clamp(22px,2.1vw,29px)}}
-@media(min-width:701px) and (max-width:919px){section a:last-child{grid-column:span 2;width:calc(50% - 1vw);justify-self:center}}
+section a:nth-child(4){background:#101d35}
+section a:nth-child(4) small{color:#a6ccfd}
+@media(min-width:1040px){section{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}footer{font-size:23px}b{width:39px;line-height:37px;font-size:21px}}
